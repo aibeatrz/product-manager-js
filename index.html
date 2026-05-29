@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Lista de Produtos</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+  <h1>Lista de Produtos</h1>
+
+  <div class="container">
+
+    <!-- PAINEL ESQUERDO -->
+    <div class="painel-esquerdo">
+
+      <input
+        type="text"
+        id="nome"
+        placeholder="Nome do produto"
+      >
+
+      <input
+        type="number"
+        id="preco"
+        placeholder="Preço"
+      >
+
+      <button id="btn">
+        Adicionar
+      </button>
+
+      <br><br>
+
+      <input
+        type="text"
+        id="buscar"
+        placeholder="Buscar produto"
+      >
+
+      <button id="ordenarNome">
+        Ordenar por nome
+      </button>
+
+      <button id="ordenarPreco">
+        Ordenar por preço
+      </button>
+
+      <button id="favoritos">
+        Mostrar favoritos
+      </button>
+
+      <button id="darkMode">
+        🌙 Dark Mode
+      </button>
+
+      <h3 id="contador"></h3>
+
+      <h3 id="concluidos"></h3>
+
+      <h3 id="total"></h3>
+
+      <h3 id="maisCaro"></h3>
+
+    </div>
+
+    <!-- PAINEL DIREITO -->
+    <div class="painel-direito">
+
+      <ul id="lista"></ul>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- MODAL -->
+  <div id="modal" class="modal-escondido">
+
+    <div class="modal-conteudo">
+
+      <h2>
+        Deseja remover este produto?
+      </h2>
+
+      <div class="botoes-modal">
+
+        <button id="confirmarRemover">
+          Sim
+        </button>
+
+        <button id="cancelarRemover">
+          Cancelar
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="toast"></div>
+
+  <div id="modalEditar" class="modal-escondido">
+    <div class="modal-conteudo">
+
+      <h2>Editar produto</h2>
+
+      <input
+        type="text"
+        id="editarNome"
+        placeholder="Novo nome"
+        >
+
+      <input
+        type="number"
+        d="editarPreco"
+        placeholder="Novo preço"
+      >
+
+      <div class="botoes-modal">
+
+        <button id="salvarEdicao">Salvar</button>
+
+        <button id="cancelarEdicao">Cancelar</button>
+
+        </div>
+        
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
